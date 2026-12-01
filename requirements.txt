@@ -1,0 +1,5 @@
+streamlit>=1.50,<2
+requests>=2.31,<3
+pandas>=2.0,<3
+plotly>=5,<8
+eunoia[plotly]>=0.7,<1
