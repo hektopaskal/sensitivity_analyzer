@@ -1,6 +1,6 @@
 # Successive Query Builder for Scopus
 
-A Streamlit app implementing the complete procedure from Part A of Michael Fellmann, *Successive Query Building with Sensitivity Analysis* (2024): it builds each facet bottom-up with a threshold, then combines the facets with AND and runs a leave-one-out sensitivity analysis. Optional overlap diagrams show how the terms within a facet overlap.
+A Streamlit app that implements the complete procedure from Part A of Michael Fellmann, *[Successive Query Building with Sensitivity Analysis (2024)](https://www.researchgate.net/publication/385914661_Successive_Query_Building_with_Sensitivity_Analysis_Tutorial_and_Demonstration)*
 
 ## Run with Micromamba
 
@@ -61,4 +61,4 @@ Sources:
 python -m pytest -q
 ```
 
-The unit tests use fake Scopus counts and a mocked Eunoia object; **the code has not been run against live Scopus credentials**. Confirm Elsevier entitlement and generated query validity with a small real-world query first.
+The unit tests use fake Scopus counts and a mocked Eunoia object. Confirm Elsevier entitlement and generated query validity with a small real-world query first.
